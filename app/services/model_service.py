@@ -12,7 +12,7 @@ def predict_car_price(data: dict):
     if cached:
         return cached
     
-    input_data = pd.DataFrame(data)
+    input_data = pd.DataFrame([data])
     prediction = model.predict(input_data)[0]
     set_cached_prediction(cache_key, prediction, expiry= 120)
     return prediction
