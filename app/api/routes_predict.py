@@ -20,6 +20,6 @@ class CarFeatures(BaseModel):
     seats: float
 
 @router.post('/predict')
-def predict_price(car: CarFeatures, user= Depends(get_current_user), _= Depends(get_api_key))
+def predict_price(car: CarFeatures, user= Depends(get_current_user), _= Depends(get_api_key)):
     prediction = predict_car_price(car.model_dump())
-    return {'predicted_price': f'{prediction:,.2f}'}
+    return {'predicted_price': f'{prediction:,.2f1}'}

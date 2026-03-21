@@ -1,5 +1,5 @@
 from datetime import datetime, timezone, timedelta
-from jose import jwt, JWTError
+from jose import jwt, JWTError # type: ignore
 from app.core.config import settings
 
 def create_token(data: dict, expire_minutes= 30):
