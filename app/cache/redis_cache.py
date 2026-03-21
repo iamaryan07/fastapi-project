@@ -7,8 +7,8 @@ redis_client = redis.StrictRedis.from_url(settings.REDIS_URL, decode_responses= 
 def get_cached_prediction(key: str):
     value = redis_client.get(key)
     if value:
-        return eval(value)
+        return json.loads(value)
     return None
 
-def set_cached_prediction(key: str, value: dict, expiry= 3600):
-    redis_client.setex(key, expiry, value= str(value))
+def set_cached_prediction(key: str, value, expiry= 120):
+    redis_client.setex(key, expiry, json.dumps(value))
