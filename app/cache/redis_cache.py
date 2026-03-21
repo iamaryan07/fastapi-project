@@ -11,4 +11,4 @@ def get_cached_prediction(key: str):
     return None
 
 def set_cached_prediction(key: str, value: dict, expiry= 3600):
-    redis_client.setex(key, time= expiry, value= str(value))
+    redis_client.setex(key, expiry, value= str(value))
