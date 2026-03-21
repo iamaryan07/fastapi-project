@@ -1,0 +1,91 @@
+# ----------------------
+# Python
+# ----------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# compiled extensions
+*.so
+
+# ----------------------
+# Virtual environments
+# ----------------------
+.env
+.venv
+venv/
+ENV/
+env/
+
+# ----------------------
+# Environment variables
+# ----------------------
+.env.*
+!.env.example
+
+# ----------------------
+# Jupyter
+# ----------------------
+.ipynb_checkpoints
+
+# ----------------------
+# ML / Training artifacts
+# ----------------------
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.pth
+*.onnx
+models/
+checkpoints/
+
+# ----------------------
+# Logs
+# ----------------------
+logs/
+*.log
+
+# ----------------------
+# Data (usually large)
+# ----------------------
+data/*
+!data/.gitkeep
+
+# ----------------------
+# Cache
+# ----------------------
+.cache/
+*.cache
+
+# ----------------------
+# Docker
+# ----------------------
+docker-compose.override.yml
+
+# ----------------------
+# IDE
+# ----------------------
+.vscode/
+.idea/
+
+# ----------------------
+# OS
+# ----------------------
+.DS_Store
+Thumbs.db
+
+# ----------------------
+# Build
+# ----------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# ----------------------
+# Testing
+# ----------------------
+.pytest_cache/
+.coverage
+htmlcov/
