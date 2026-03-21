@@ -31,13 +31,10 @@ env/
 # ----------------------
 # ML / Training artifacts
 # ----------------------
-*.pkl
-*.joblib
 *.h5
 *.pt
 *.pth
 *.onnx
-models/
 checkpoints/
 
 # ----------------------
